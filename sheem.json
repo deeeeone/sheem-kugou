@@ -1,0 +1,18 @@
+{
+  "id": "com.deeeeone.kugou",
+  "name": "Kugou",
+  "description": "Play songs from Kugou Music, matched by Deezer track",
+  "version": "1.0.0",
+  "licence": "MIT",
+  "entry": "worker.js",
+  "does": [
+    "stream"
+  ],
+  "hosts": [
+    "mobiles.kugou.com",
+    "yy.kxwa.top",
+    "api.deezer.com"
+  ],
+  "settings": [],
+  "resources": []
+}
